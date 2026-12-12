@@ -1,0 +1,46 @@
+body {
+  background-color: #fff4d6;
+  color: #333333;
+  font-family: Verdana, sans-serif;
+  margin: 40px;
+}
+
+h1 {
+  color: #d62828;
+  text-align: center;
+  font-size: 40px;
+}
+
+h2 {
+  color: #003049;
+}
+
+h3 {
+  color: #b85c00;
+}
+
+a {
+  color: #d62828;
+  font-weight: bold;
+}
+
+.my-work {
+  display: flex;
+  flex-direction: column;
+}
+
+.work-card {
+  background-color: white;
+  border: 4px dashed #003049;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 10px 0; 
+}
+
+img {
+  max-width: 100%;
+}
+
+iframe {
+  border: 2px solid #003049;
+}

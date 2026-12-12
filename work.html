@@ -1,0 +1,73 @@
+<html> 
+ <head>
+   <title>Loc | My Work</title>
+   <link rel="stylesheet" href="style.css">
+ </head>
+
+ <body>
+   <h1>Check out my work!</h1>
+   <p>
+     Here are some of the projects I made in Intro to Informatics this semester.
+   </p>
+
+   <div class="my-work">
+
+     <div class="work-card">
+       <h2>My Generative Art</h2>
+       <iframe src="https://editor.p5js.org/locnguyen/full/S7C1D6pO_" width="100%" height="400"></iframe>
+       <p><a href="https://editor.p5js.org/locnguyen/sketches/S7C1D6pO_">Open my art in the p5.js editor</a></p>
+       <p>
+         My rule was to spawn one circle at a time in a random spot, with a random size and random colors, so the pattern changes every time.
+         I can change minSize and maxSize to make the circles bigger or smaller, speed to change how fast they appear, and the numbers in fill() to change the colors.
+         I also tried out frameRate() and the 4th number in fill(), which makes the circles see-through!
+       </p>
+     </div>
+
+     <div class="work-card">
+       <h2>My Strudel Song</h2>
+       <iframe src="https://strudel.cc/#Ly8gIlNhbXBsZXMgaW1wb3J0aW5nIgpzYW1wbGVzKCdnaXRodWI6dGlkYWxjeWNsZXMvRGlydC1TYW1wbGVzJykKCmRydW1zOgpzKCI8W2JkIH4gYmQgfl0gW2JkIH4gYmQgYmRdPiwgfiBzbiB%2BIHNuLCBoaCo0IikKLnMoIjgwOCIpCgpjaG9yZHM6Cm4oIlswLCAyLCA0XSIuYWRkKCI8MCA1IDIgNj4iKSkKICAuc2NhbGUoIkQzOm1pbm9yIikKICAucygidHJpYW5nbGUiKQoKbWVsb2R5OgpuKCI8WzQgMyAyIF9dIFsyIF8gMCBfXSBbNCA1IDYgNF0gWzEgXyB%2BIH5dPiIpCiAgLnNjYWxlKCJENDptaW5vciIpCiAgLnMoInBpYW5vIikK" width="100%" height="400"></iframe>
+       <p><a href="https://strudel.cc/#Ly8gIlNhbXBsZXMgaW1wb3J0aW5nIgpzYW1wbGVzKCdnaXRodWI6dGlkYWxjeWNsZXMvRGlydC1TYW1wbGVzJykKCmRydW1zOgpzKCI8W2JkIH4gYmQgfl0gW2JkIH4gYmQgYmRdPiwgfiBzbiB%2BIHNuLCBoaCo0IikKLnMoIjgwOCIpCgpjaG9yZHM6Cm4oIlswLCAyLCA0XSIuYWRkKCI8MCA1IDIgNj4iKSkKICAuc2NhbGUoIkQzOm1pbm9yIikKICAucygidHJpYW5nbGUiKQoKbWVsb2R5OgpuKCI8WzQgMyAyIF9dIFsyIF8gMCBfXSBbNCA1IDYgNF0gWzEgXyB%2BIH5dPiIpCiAgLnNjYWxlKCJENDptaW5vciIpCiAgLnMoInBpYW5vIikK">Open my song in Strudel</a></p>
+       <p>
+         My song has 3 parts: drums, chords and a piano melody, all in D minor.
+         I showed it to my friend and they said it was cozy but could be a little more calming, so I changed the hi-hats from hh*8 to hh*4 and gave the drums a softer 808 sound.
+         I kept the change because it sounded way more relaxing!
+       </p>
+     </div>
+
+     <div class="work-card">
+       <h2>My R Graphs</h2>
+       <p>
+         For this project I used R to look at TVmaze data on One Piece, one of my favorite shows.
+         I made 3 graphs to see how the episodes are rated and who shows up the most.
+         Something new I learned was using grepl() to search every episode description for a name.
+       </p>
+
+       <h3>Most Highly Rated One Piece Episodes</h3>
+       <img src="01_episode_ratings.png" alt="Yellow histogram of One Piece episode ratings from 6 to 10. Most episodes fall between 8 and 9, with the tallest bar just under 9 at about 150 episodes. Only a few episodes are rated between 6 and 7.">
+       <p>Most episodes are rated between 8 and 9, and only a few are down around 6 or 7.</p>
+
+       <h3>Ratings Across the Series</h3>
+       <img src="02_ratings_over_time.png" alt="Blue line graph of episode rating across about 1,180 episodes in order. Ratings stay mostly between 7 and 10 the whole way. The lowest ratings, around 6, appear in the first 250 episodes.">
+       <p>The ratings stay pretty steady over 1,000+ episodes, but the first 250 episodes jump around the most and have the lowest ratings.</p>
+
+       <h3>Who Shows Up Most in One Piece Episodes</h3>
+       <img src="03_summary_words.png" alt="Bar graph counting how many episode descriptions mention each word. Luffy appears in about 600 descriptions, Sanji in about 180, Zoro in about 175, and Marine in about 65.">
+       <p>Luffy shows up in about 600 episode descriptions, way more than anyone else, which makes sense since he's the main character!</p>
+     </div>
+
+   </div>
+
+   <h2>Reflection</h2>
+   <p>
+     One thing all my projects have in common is the different types of patterns.
+     In my generative art, I wrote a simple rule and let random() make a different picture every time.
+     In Strudel, I made patterns that change every cycle to build a song.
+     In R, I looked for patterns that were already in real data about my favorite show.
+     This semester I was introduced to writing different types of codes and changing one thing at a time to see what would happen.
+     In the future, I'd like to try exploring all types of different interactive codes that I could implement in my coding. 
+   </p>
+
+   <a href="index.html">Back to About Me</a>
+
+ </body>
+</html>
